@@ -42,7 +42,7 @@ m.n             m為總長度
                 n為保留小數點後n位
 
 
-串列函式:
+串列(list)函式:
 函式          參數
 len(list)
 max(list)    list串列
@@ -60,6 +60,29 @@ list. clear()
 list.copy()
 List.reverse（）
 
+集合(set)
+聯集
+A | B
+交集
+A & B
+差集
+A - B
+對稱差
+A ^ B
+
+常用集合方法:6-41
+set.add()
+set.clear()
+set.copy()
+set.difference()
+set.discard(item)/set.remove(item)
+set.intersection(set1[,set2,...])
+set.isdisjoint()
+set.issubset()
+set.issuperset()
+set.pop
+set.symmetric_difference()
+
 常用元組函數
 len (tuple)
 max(tuple)
@@ -74,22 +97,38 @@ chr(x) ord(x) str(x) max( 參數列) min(參數列) len(x) sum(list)
 
 
 與字串有關的函數
-方法								參數							
-starswitch(suffix[,start,end])		suffix-可為一個字符或一個元素
-									start-開始位置
-									end-結束位置
-endswitch(suffix[,start,end])
+方法										參數							
+starswitch(suffix[,start,end])				suffix-可為一個字符或一個元素
+											start-開始位置
+											end-結束位置
+endswitch(suffix[,start,end])				suffix-可為字符或符號
+											start-開始位置
+											end-結束位置
+find(sub,beg=0,end = len(string))			sub-欲搜尋字符
+											beg-開始搜尋字符，預設為第一個字符，其索引值為0
+str.join(seq)								str-指定連接序列的字符
+											seq-欲連接元素序列
+lstrip([chars])								chars-指定刪除的字符。預設空格
+rstrip([chars])						
+strip([chars])
+replace(old,new[, max])						odd-舊字符
+											new-新字符
+											max-可選，替換不超過的次數
+split(str = "",num = string.count(str))		str-分隔符
 
 
 
 
-
-
-
-
-
-
-
+跳脫字元
+符號				用途
+\'/\""				單引號/雙引號
+\n					換行字元
+\t					水平製表字元
+\v					垂直製表字元
+\b					退格
+\r					將游標返回行頭
+\\					反斜線
+\					續行字元
 
 常用內建模組
 os模組一建立檔案、檔案刪除、異動檔名

@@ -19,7 +19,7 @@ def init_db():
             )
         """)
         conn.commit()
-    print("資料庫與 quotes 資料表已準備就緒！")
+    print("資料庫與 quotes 資料表")
 
 
 def fetch_and_save_data():
@@ -65,7 +65,7 @@ def fetch_and_save_data():
 
 def verify_saved_data():
     """驗證資料庫內容"""
-    print("\n=== 🔍 查詢資料庫中的名言紀錄 ===")
+    print("\n查詢資料庫中的名言")
     with sqlite3.connect(DB_PATH) as conn:
         cursor = conn.cursor()
         cursor.execute("SELECT id, author, content FROM quotes LIMIT 3")

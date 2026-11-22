@@ -282,6 +282,18 @@ O
 
 
 網址解析
+分析網頁原始碼
+urllib,request.urlopen()網頁擷取(Web scraping)函數利用程式下載網頁並從中擷取資訊的技術
+urllib.response物件
+語法:
+webData = urllib.request.urlopen(網址)
+方法			說明
+getcode()		取得HTTP的狀態碼，回傳200表示請求成功
+getheader()		回傳urllib.response物件的網頁表頭
+geturl()		取得解析過的URL以字串回傳
+info()			取得URLmeta標記的相關訊息
+read()			
+urlopen()		取得URL內容
 
 
 

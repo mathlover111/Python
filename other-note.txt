@@ -70,13 +70,15 @@ A - B
 對稱差
 A ^ B
 
-常用集合方法:6-41
-set.add()
-set.clear()
-set.copy()
-set.difference()
-set.discard(item)/set.remove(item)
-set.intersection(set1[,set2,...])
+常用集合方法:
+方法									參數						
+set.add()																					
+set.clear()																			
+set.copy()																								
+set.difference()																							
+set.discard(item)/set.remove(item)		item-欲移除的元素
+set.intersection(set1[,set2,...])		set1-必填。欲搜尋相同元素的集合
+										set2-可選。欲搜尋其他相同元素的集合，可多個並以逗號分隔
 set.isdisjoint()
 set.issubset()
 set.issuperset()
@@ -115,8 +117,6 @@ replace(old,new[, max])						odd-舊字符
 											new-新字符
 											max-可選，替換不超過的次數
 split(str = "",num = string.count(str))		str-分隔符
-
-
 
 
 跳脫字元
@@ -207,6 +207,81 @@ calender.setfirstweekday
 calender.isleap								year-年
 calender.leapdays(y1.y2)					y1,y2-年
 
+lambda函數:
+主要目的為了簡化程式，或稱匿名函數(Anonymous function)，語法如下
+lambda 參數串列,... : 運算式
+
+套件管理程式-pip
+第三方套件集中地PyPI，網址:https://pypi.org
+
+pip(python install package)管理工具
+
+
+演算法
+輸入(Input)
+有效性(Effectiveness)
+明確性(Definiteness)
+有限性(Finiteness)
+輸出(Output)
+演算法和程序(procedure)不同?
+程序在等待迴路(waiting loop)違反演篹法的有限性，演算法都能夠利用程式流程圖表現，但因為程序流程圖可能包含無窮迴路，無法利用演算法表達
+
+流程圖(Flow Diagram)
+起始符號:表示程式的開始或結束
+ _____
+(_____)
+
+輸入/輸出符號:表示資料的輸入或輸出結果
+ ______
+/_____/
+
+程序符號:程序中的一般步驟，程序中最常用的圖形
+ _______
+|_______|
+
+決策判斷符號:條件判斷的圖形
+/\
+\/
+文件符號:導向某份文件
+__________
+|	_	  |
+-		_
+  _
+
+流向符號:符號之間的連接線，箭頭方向表示工作流向
+|
+v
+連結符號:上下流程圖的連接點
+O
+
+虛擬語言(Pseudo-Language)
+接近高階程式語言的寫法，需要特定的前置處理器(preprocessor)，經常使用的有SPARKS、PASCAL-LIKE等語言
+
+程式語言
+
+演算法效能分析
+時間與空間
+時間複雜度(Time Complexity):程式的執行時間
+空間複雜度(Space Complexity):程式在電腦記憶體所佔的空間大小
+
+常見的經典演算法
+分治演算法與遞迴
+分治法(Divide and computer):分而治之
+遞迴:
+直接遞迴(Direct Recursion):允許呼叫該函數本身
+間接遞迴(Indirect Recursion):呼叫其他遞迴函數，再從其他函數呼叫回原來的遞迴函數
+
+動態規劃演算法(Dynamic Programming Algorithm,DPA)
+疊代演算法(iterative method)
+排序演算法(Sorting)
+
+搜尋演算法
+循序搜尋法
+二分搜尋法
+回朔演算法(Backtracking)
+
+
+網址解析
 
 
 

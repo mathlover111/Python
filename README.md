@@ -37,6 +37,9 @@
 * **`07_bit_operator.py`**
   * **功能**:用位元運算子(bitwise operator)進行位元與位元間的邏輯運算
   * **重點**: A & B(A與B進行AND運算)，A | B(A與B進行OR運算)，~A(A進行NOT運算)，A^B(A與B進行XOR運算)
+* **`08_shift.py`**
+  * **功能**:
+  * **重點**:   
 ---
 
 ## 📁 Step 03：就只是控制

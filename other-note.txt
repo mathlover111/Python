@@ -41,6 +41,11 @@ String
 m.n             m為總長度
                 n為保留小數點後n位
 
+位移運算子
+位元位移運算子		說明			使用語法
+	<<			A進行左移n個位元運算	  A<<n
+	>>			A進行右移n個位元運算	  A>>n
+
 
 串列(list)函式:
 函式          參數
@@ -93,8 +98,8 @@ tuple(seq)
 Sum(tuple)
 
 數值函數
-int(x) bin(x) hex(x) oct(x) float(x) abs(x) divmod (a,b)  pow (x,y ［,z ）） round (x[,y])
-chr(x) ord(x) str(x) max( 參數列) min(參數列) len(x) sum(list)
+int(x) bin(x) hex(x) oct(x) float(x) abs(x) divmod (a,b)  pow (x,y［,z ）） round (x[,y])
+chr(x) ord(x) str(x) max(參數列) min(參數列) len(x) sum(list)
 
 
 

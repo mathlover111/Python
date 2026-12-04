@@ -135,6 +135,16 @@ split(str = "",num = string.count(str))		str-分隔符
 \\					反斜線
 \					續行字元
 
+與對齊格式有關的方法
+方法							參數				用途
+center(width,fillchar)			width-字串總長度		指定總長度並將字串置中，其餘長度以填充字符，預設為空格
+								fillchar-填充字符
+ljust(width,fillchar)								指定總長度並將字串置左，其餘長度以填充字符填滿
+rjust(width,fillchar)								
+zfill(width)										字串左側補0
+partition(sep)										字串分割成三部分，sep前，sep，sep後
+splitlines([keepends])								依符號分割字串為序列元素,keepends = True保留分割的符號
+
 常用內建模組
 os模組一建立檔案、檔案刪除、異動檔名
 			函數         參數   						用途

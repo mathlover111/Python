@@ -48,20 +48,20 @@ m.n             m為總長度
 
 
 串列(list)函式:
-函式          參數
+函式          				參數
 len(list)
-max(list)    list串列
+max(list)    				list串列
 min(list)
-list(seq)    seq-tuple型態
-list.append(obj)  obj －對象
-list.count(obj) obj －對象 
-list.extend (seq) 可為list､tuple､集合、字典
-list index (x[, start, end])
-list.insert (index,obj )
+list(seq)   	 			seq-tuple型態
+list.append(obj)  			obj －對象
+list.count(obj) 			obj －對象 
+list.extend (seq) 			可為list､tuple､集合、字典
+list index (x[, start, end]) x-欲搜尋的字符
+list.insert (index,obj)
 list. pop(［index = －1 ])
 list. remove (obj)
-list.sort (key = None ，reverse = False)
-list. clear()
+list.sort (key = None ,reverse = False)
+list.clear()
 list.copy()
 List.reverse（）
 

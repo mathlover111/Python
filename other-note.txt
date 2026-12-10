@@ -155,16 +155,17 @@ cmp(dic1,dic2)	dic1、dic2-字典		比較兩邊字典的元素
 len(dict)							計算字典元素個數，即key的總數
 str(dict)							以字串方式輸出字典的key:value
 方法包含:
-方法										參數		用途
-dict.clear()
-dict.copy()
-dict.fromkeys(seq[,value])
-dict.get(key,default=None)
+方法										參數										用途
+dict.clear()																			清空字典
+dict.copy()																				複製字典
+dict.fromkeys(seq[,value])					seq-key串列									創建一個新字典
+											value-可選。設置value，預設為None
+dict.get(key,default=None)																返回欲搜尋key的值，若不存在，則返回欲設值
 key in dict
-dict.items()
-dict.setdefault(key,default = None)
-dict.update(dict2)
-dict.pop(key[,default])
+dict.items()																			以列包裹元組方式返回鍵值
+dict.setdefault(key,default = None)														setdefault()會自動添加key，value為預設值
+dict.update(dict2)																		將字典的key:value更新到另一個字典當中
+dict.pop(key[,default])																	刪除ley:value並返回被刪除的value
 常用內建模組
 os模組一建立檔案、檔案刪除、異動檔名
 			函數         參數   						用途

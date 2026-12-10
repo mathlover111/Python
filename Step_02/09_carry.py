@@ -1,0 +1,11 @@
+num=123
+print(num)
+num1=bin(num)
+print(num1)
+num2=oct(num)
+print(num2)
+num3=hex(num)
+print(num3)
+print(int(num1,2))
+print(int(num2,8))
+print(int(num3,16))

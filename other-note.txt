@@ -345,6 +345,17 @@ urlopen()		取得URL內容
 由上往下，一筆筆讀取檔案內容。如果要儲存資料時，則將資料附加在檔案的尾端，這種存取方式常用於文字檔案，而被存取的檔案則稱為循序檔
 隨機式存取(Random Access)
 
-檔案功能模組10-4
-
+檔案功能模組
+模組							用途
+os.path
+pathlib
+shutil
+fileinput
+tempfile
+glob
+fnmatch
+linecache
+shutil.copyfile(str,dst)
+shutil.copy2(str,dst)
+shutil.move(str,dst)
 

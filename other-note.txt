@@ -347,15 +347,41 @@ urlopen()		取得URL內容
 
 檔案功能模組
 模組							用途
-os.path
-pathlib
-shutil
-fileinput
-tempfile
-glob
-fnmatch
-linecache
-shutil.copyfile(str,dst)
-shutil.copy2(str,dst)
-shutil.move(str,dst)
+os.path							取得檔案的屬性
+pathlib							類似於os功能，屬於更高階且完整的檔案系統功能並適用於不同操作系統
+shutil							用於檔案移動、複製以及權限管理
+fileinput						可針對一個或多個檔案的內容操作
+tempfile						用於建立臨時檔案和目錄，關閉後會自動刪除
+glob							查詢符合關鍵字的文件路徑名
+fnmatch							需搭配使用os.listdir取得文件列表
+linecache						返回文件中所指定行數內容
+shutil.copyfile(str,dst)		scr複製檔案至dst，若src同dst會顯示SameFileError，dst已含有檔案則直接覆蓋
+shutil.copy2(str,dst)			複製相關檔案資訊至dst
+shutil.move(str,dst)			移動檔案
 
+linecache
+linecache可從檔案中取得任何行中的內容，由於內容取得後會存在緩存區
+函式								參數			用途
+linecache.getlines(filename)		filename-檔名	返回檔案中全部內容，每行以序列為結構
+linecache.getline(filename,lineno)	lineno-行數		返回檔案第N行內容
+linecache.clearcache()								清除緩存
+linecache.checkcache([filename])	filename-檔名	檔案若有異動則檢查緩存區數據並更新
+linecache.updatecache(filename)		filename-檔名	檔案若異動則更新緩存區數據
+
+建立/讀取檔案
+屬性			說明
+file.closed		若檔案已關閉為True;反之為False
+file.mode		返回開啟檔案的定義模式
+file.name		返回檔案名稱
+
+若要為檔案內增加內容需要透過該函式
+函式							參數				用途
+file.write(str)					str-字串			將字串寫入檔案並返回字串長度
+file.writelines(sequence)		sequence-序列		將序列中的字串寫入檔案，如需換行則可制定換行符號
+
+由以下函式進行讀取:
+函式						參數								用途
+file.read([size])			size-指定讀取的字節數，為int型態		用於檔案內讀取指定字數範圍的字串
+file.readline([size])		size-指定讀取的字節數，為int型態		用於讀取檔案整行字串，包含"\n"換行符		
+
+file.readlines([size])		size-指定讀取的字節數，為int型態

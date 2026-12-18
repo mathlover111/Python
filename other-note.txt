@@ -384,4 +384,7 @@ file.writelines(sequence)		sequence-序列		將序列中的字串寫入檔案，
 file.read([size])			size-指定讀取的字節數，為int型態		用於檔案內讀取指定字數範圍的字串
 file.readline([size])		size-指定讀取的字節數，為int型態		用於讀取檔案整行字串，包含"\n"換行符		
 
-file.readlines([size])		size-指定讀取的字節數，為int型態
+file.readlines([size])		size-指定讀取的字節數，為int型態		用於讀取所有行列並以序列結構返回
+
+常見檔案處理方法
+函式			參數			用途

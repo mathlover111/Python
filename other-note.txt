@@ -387,8 +387,8 @@ file.readline([size])		size-指定讀取的字節數，為int型態		用於讀�
 file.readlines([size])		size-指定讀取的字節數，為int型態		用於讀取所有行列並以序列結構返回
 
 常見檔案處理方法
-函式			參數			用途
-file.flush()
-file.seek(offset[,whence])
-file.tell()
-fill.truncate([size])
+函式							參數									用途
+file.flush()						
+file.seek(offset[,whence])		
+file.tell()																返回當前游標位置
+fill.truncate([size])			size-指定讀取的字節數，為int型態

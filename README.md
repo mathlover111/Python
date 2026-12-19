@@ -52,9 +52,12 @@
 123
 
 * **`10_bool.py`**
-  * **功能**:       
-  * **重點**:
-
+  * **功能**:學習布林值bool，如果為0或空字串回傳false       
+  * **重點**:bool(0)時為False，bool(1)或()裡為非空字串時為True，例如print(bool(""))則回傳False
+  * **答案**:False
+True
+True
+False
 * **`11_ExFloat.py`**
   * **功能**:
   * **重點**:

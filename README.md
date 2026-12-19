@@ -69,8 +69,15 @@ False
 
    不足數位補0(以*替代) : 003.14
 * **`12_ExSet.py`**
-  * **功能**:
-  * **重點**:  
+  * **功能**:學習差集Difference、交集Intersection、聯集Union的用法，使用{"class"}定義每個子
+  * **重點**:set聯集、交集、差集 = 集合a.聯集、交集、差集(集合b)作為主要運算再print出聯集、交集、差集
+  * **答案**:a差集: {'classB', 'classC'}
+
+      b差集: {'classD', 'classE'}
+
+      交集: {'classA'}
+
+      聯集: {'classB', 'classD', 'classC', 'classA', 'classE'}
 ---
 
 ## 📁 Step 03：就只是控制
